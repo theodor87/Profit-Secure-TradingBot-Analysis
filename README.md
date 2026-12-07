@@ -150,6 +150,8 @@ The analysis covered the complete data analysis workflow, from importing and val
 
 The project demonstrates the practical application of Python, Pandas, and Matplotlib for financial data analysis and the ability to transform raw trading records into structured and meaningful analytical results.
 
-![Trade Results](visualizations/trade_results.png)
-![Profit Distribution](visualizations/profit_distribution.png)
-![Profit Per Pair](visualizations/profit_per_pair.png)
+## Visualizations
+
+<img src="visualizations/trade_results.png" alt="Distribution of Trade Results" width="600">
+<img src="visualizations/profit_distribution.png" alt="Profit Distribution" width="600">
+<img src="visualizations/profit_per_pair.png" alt="Profit Per Pair" width="600">
